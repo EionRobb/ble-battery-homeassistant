@@ -1,0 +1,13 @@
+{
+  "title": "BLE Battery",
+  "config": {
+    "step": {"user": {
+      "title": "Add a Bluetooth battery",
+      "description": "Enter any device that exposes the standard Bluetooth Battery Service. No brand list is used. A sleeping device can be added now and verified when it wakes. Leave Bluetooth source blank for automatic adapter selection, or enter a proxy's Bluetooth MAC address.",
+      "data": {"address": "Device Bluetooth address", "name": "Device name", "source": "Bluetooth source address (optional)", "poll_interval": "Polling interval (seconds)"}
+    }},
+    "error": {"invalid_address": "Enter a Bluetooth address such as AA:BB:CC:DD:EE:FF.", "invalid_source": "Enter a valid Bluetooth source address or leave it empty."},
+    "abort": {"already_configured": "This device is already configured."}
+  },
+  "options": {"step": {"init": {"title": "Battery connection", "data": {"source": "Bluetooth source address (optional)", "poll_interval": "Polling interval (seconds)"}}}, "error": {"invalid_source": "Enter a valid Bluetooth source address or leave it empty."}}
+}
