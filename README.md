@@ -25,4 +25,4 @@ Turn on your device, then enter:
 
 Use **Refresh battery** for an immediate reading. Connection and polling settings can be changed from the integration's options.
 
-The integration connects briefly to read the battery. Devices must be awake and in range; readings become unavailable when the device cannot be reached. Devices with proprietary battery services need a device-specific integration.
+The integration connects briefly to read the battery. Devices must be awake and in range for new readings. When a device cannot be reached, its last successful reading and read time stay unchanged. Devices with proprietary battery services need a device-specific integration.
